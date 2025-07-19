@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "title": "HOA Bylaws 2024",
+    "description": "Official bylaws governing the Riverwood Ranch homeowners association",
+    "type": "bylaw",
+    "uploadDate": "2024-01-15",
+    "fileContent": "/documents/bylaws-2024.pdf"
+  },
+  {
+    "id": "2",
+    "title": "Annual Budget Report",
+    "description": "Financial overview and budget allocation for the current fiscal year",
+    "type": "financial",
+    "uploadDate": "2024-03-10",
+    "fileContent": "/documents/budget-2024.xlsx"
+  },
+  {
+    "id": "3",
+    "title": "Board Meeting Minutes - March 2024",
+    "description": "Minutes from the monthly board meeting discussing community improvements",
+    "type": "minutes",
+    "uploadDate": "2024-03-15",
+    "fileContent": "/documents/minutes-march-2024.pdf"
+  },
+  {
+    "id": "4",
+    "title": "Property Maintenance Agreement",
+    "description": "Service agreement with landscaping and maintenance contractors",
+    "type": "agreement",
+    "uploadDate": "2024-02-20",
+    "fileContent": "/documents/maintenance-agreement.pdf"
+  },
+  {
+    "id": "5",
+    "title": "Ranch Property Map",
+    "description": "Detailed map showing property boundaries and common areas",
+    "type": "map",
+    "uploadDate": "2024-01-05",
+    "fileContent": "/documents/property-map.png"
+  },
+  {
+    "id": "6",
+    "title": "Community Event Schedule",
+    "description": "Calendar of upcoming community events and activities",
+    "type": "schedule",
+    "uploadDate": "2024-04-01",
+    "fileContent": "/documents/event-schedule.pdf"
+  }
+]
