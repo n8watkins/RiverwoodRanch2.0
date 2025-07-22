@@ -49,17 +49,17 @@ export default function SimpleHero() {
         ))}
       </div>
 
-      <div className="absolute inset-0 bg-gradient-to-r from-[var(--ranch-green-800)]/99 via-[var(--ranch-green-700)]/50 to-[var(--ranch-green-600)]/30"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-[var(--ranch-green-800)] from-20% via-[var(--ranch-green-700)]/80 via-60% to-[var(--ranch-green-600)]/30 to-80%"></div>
       <div className="container-ranch relative z-10 text-white">
-        <div className="max-w-3xl animate-slide-up">
-          <h1 className="heading-1 text-white mb-6 leading-tight">
+        <div className="max-w-3xl animate-slide-up text-left">
+          <h1 className="heading-1 text-white mb-6 leading-tight text-left">
             Welcome to Riverwood Ranch
           </h1>
-          <p className="text-xl md:text-2xl mb-8 leading-relaxed text-white/90 font-light">
+          <p className="text-xl md:text-2xl mb-8 leading-relaxed text-white/90 font-light text-left">
             A serene community in the heart of Southern California
           </p>
          
-          <div className="flex flex-col sm:flex-row gap-4">
+          <div className="flex flex-col sm:flex-row gap-4 justify-start">
             <button 
               className="bg-white text-[var(--ranch-green-600)] px-6 py-3 rounded-lg font-semibold hover:bg-[var(--ranch-cream-100)] transition-all duration-300 hover:-translate-y-0.5 animate-scale-in inline-flex items-center justify-center gap-2"
               onClick={() => scrollToElement('about')}
@@ -81,7 +81,7 @@ export default function SimpleHero() {
       </div>
 
       {/* Carousel Indicators */}
-      <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 z-20">
+      <div className="absolute bottom-6 left-6 md:left-[var(--spacing-lg)] z-20">
         <div className="flex space-x-2">
           {ranchImages.map((_, index) => (
             <button
