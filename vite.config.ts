@@ -8,5 +8,13 @@ export default defineConfig({
     alias: {
       '@': path.resolve(__dirname, './src')
     }
+  },
+  server: {
+    allowedHosts: [
+      'c77c000835df6c.lhr.life',
+      'localhost',
+      '127.0.0.1',
+      '.lhr.life'
+    ]
   }
 })

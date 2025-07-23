@@ -72,7 +72,7 @@ arise.
               
               <button 
                 onClick={() => {
-                  const element = document.getElementById("contact");
+                  const element = document.getElementById("document");
                   if (element) {
                     element.scrollIntoView({ behavior: "smooth" });
                   }
