@@ -46,13 +46,12 @@ export default function SimpleHero() {
         ))}
       </div>
 
-      <div className="absolute inset-0 bg-gradient-to-r from-[var(--ranch-green-800)] from-20% via-[var(--ranch-green-700)]/80 via-60% to-[var(--ranch-green-600)]/30 to-80%"></div>
-      <div className="container-ranch-left relative z-10 text-white">
-        <div className="animate-slide-up text-left ">
-          <h1 className="heading-1 text-white mb-6 leading-tight text-left">
-            Welcome to <span className="text-[var(--ranch-gold-500)]">Riverwood Ranch</span>
+      <div className="relative z-10 text-white px-4 sm:px-6 md:px-8 lg:pl-[10rem] lg:pr-12 xl:pl-[10rem] xl:pr-16 2xl:pl-[35rem] 2xl:pr-16 flex justify-start items-center min-h-full">
+        <div className="animate-slide-up text-left bg-[var(--ranch-green-800)]/90 p-4 sm:p-6 md:p-8 rounded-lg max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg xl:max-w-xl">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight text-left">
+            Welcome to <br className="sm:hidden" /><span className="text-[var(--ranch-gold-500)]">Riverwood Ranch</span>
           </h1>
-          <h2 className="mb-6">
+          <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-4 sm:mb-6">
             A private community in Southern California.
           </h2>
           <div className="flex flex-col sm:flex-row gap-4 justify-start">

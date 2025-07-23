@@ -51,7 +51,7 @@ arise.
               />
             </div>
             
-            <div className="flex flex-col sm:flex-row gap-4 mt-6">
+            <div className="flex flex-col sm:flex-row gap-4 mt-6 justify-center">
               <button 
                 onClick={() => {
                   window.open("https://drive.google.com/file/d/19O-utM6XXc-BGI39_Az8V1Hyu22_1LcU/view", "_blank");

@@ -26,7 +26,20 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[var(--ranch-green-800)] text-white py-12">
+    <>
+      {/* Green Hills Section */}
+      <section className="relative h-80 md:h-96 lg:h-[28rem] overflow-hidden">
+        <div className="absolute inset-0">
+          <img
+            src="/images/ranch/green-hills.png"
+            alt="Green hills surrounding Riverwood Ranch"
+            className="w-full h-full object-cover"
+          />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[var(--ranch-green-800)]/30 to-[var(--ranch-green-800)]"></div>
+      </section>
+      
+      <footer className="bg-[var(--ranch-green-800)] text-white py-12">
       <div className="container-ranch">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
           {/* Company Info */}
@@ -115,5 +128,6 @@ export default function Footer() {
         </div>
       </div>
     </footer>
+    </>
   );
 }

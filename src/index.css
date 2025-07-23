@@ -98,6 +98,12 @@ body {
   color: var(--ranch-cream-900);
 }
 
+/* Paragraph Styles */
+p {
+  font-size: var(--text-lg);
+  line-height: 1.7;
+}
+
 /* Focus Styles */
 *:focus {
   outline: 2px solid var(--ranch-green-400);
