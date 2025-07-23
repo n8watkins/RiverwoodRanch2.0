@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
-import { Link, useLocation } from "wouter";
-import { scrollToElement } from "@/lib/utils";
+import { useLocation } from "wouter";
 
 // Links for scrolling within the homepage
 const scrollLinks = [

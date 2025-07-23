@@ -1,103 +1,130 @@
 [
-  {
-    "id": "1",
-    "title": "Easement Deed Cover Pages",
+  
+    {
+    "id": "14",
+    "title": "Full Deed",
     "description": "Easement Deed, dated 10 June 1947, that created Riverwood Ranch private road parcels 1-19 (recorded on June 17, 1947, as Instrument No. 2384 in Book 24661, Page 323, in Official Records County of Los Angeles).",
     "uploadDate": "1947-06-17",
+    "viewLink": "https://drive.google.com/file/d/1dOVfG9MYIM2PAKYITpciOHGT9IoGC5C7/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1dOVfG9MYIM2PAKYITpciOHGT9IoGC5C7&export=download",
     "fileContent": "/documents/easement-deed-1947-parcels-1-19.pdf"
   },
-  {
-    "id": "2",
-    "title": "Easement Deed",
-    "description": "Easement Deed, dated 10 June 1947, that created Riverwood Ranch private road parcels 1-19 containing full legal description of such parcels 1-19 (recorded on June 17, 1947, as Instrument No. 2384 in Book 24661, Page 323, in Official Records County of Los Angeles).",
-    "uploadDate": "1947-06-17",
-    "fileContent": "/documents/easement-deed-1947-full-description.pdf"
-  },
-  {
-    "id": "3",
-    "title": "Easement Deed with Complete Legal Description",
-    "description": "Easement Deed dated 10 June 1947, that created Riverwood Ranch private road parcels 1-19 containing full legal description of such parcels 1-19 (recorded on June 17, 1947, as Instrument No. 2384 in Book 24661, Pages 324-329, in Official Records County of Los Angeles).",
-    "uploadDate": "1947-06-17",
-    "fileContent": "/documents/easement-deed-1947-pages-324-329.pdf"
-  },
+ 
   {
     "id": "4",
     "title": "Indenture - June 6, 1949",
     "description": "Indenture made 6 June 1949 pursuant to which private road parcels 1-19 transferred to Riverwood Ranch Mutual Water Company, a California corporation (recorded on Jan 19, 1950, as Document No. 2552 in Book 31919, Page 14, in Official Records County of Los Angeles).",
-    "type": "indenture",
     "uploadDate": "1950-01-19",
+    "viewLink": "https://drive.google.com/file/d/1m8yHdsCOzEn6_kG5cc0qD6B7zxgJT2GN/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1m8yHdsCOzEn6_kG5cc0qD6B7zxgJT2GN&export=download",
     "fileContent": "/documents/indenture-1949.pdf"
   },
   {
     "id": "5",
     "title": "Certificate of Amendment to Articles of Incorporation - January 4, 1949",
     "description": "Certificate of Amendment to Articles of Incorporation of Riverwood Ranch Mutual Water Company execute January 4, 1949 (pursuant to which the corporation authorized acceptance of private roads rights of way located on the Riverwood Ranch).",
-    "type": "certificate",
     "uploadDate": "1949-01-04",
+    "viewLink": "https://drive.google.com/file/d/14bKxgamH4FVVAMZ9dK6r_YU8HOiOXyDd/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=14bKxgamH4FVVAMZ9dK6r_YU8HOiOXyDd&export=download",
     "fileContent": "/documents/certificate-amendment-1949.pdf"
   },
   {
     "id": "6",
     "title": "Board Memorandum - February 12, 2009",
     "description": "Memorandum dated 2-12-09 to the Board of Directors of Riverwood Ranch MWC (the \"Corporation\") describing the nature of the Corporation's legal control over the private roads and the historical background that undergirds such legal control.",
-    "type": "memorandum",
     "uploadDate": "2009-02-12",
+    "viewLink": "https://drive.google.com/file/d/1e1lgSTABLrnnqelCPDycslbhNXMF-4yc/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1e1lgSTABLrnnqelCPDycslbhNXMF-4yc&export=download",
     "fileContent": "/documents/board-memorandum-2009.pdf"
   },
   {
     "id": "7",
     "title": "Map of Parcels 1-19",
     "description": "Map of the parcels 1-19 located on the Riverwood Ranch representing the legal description of private roads of the Riverwood Ranch.",
-    "type": "map",
     "uploadDate": "2024-01-01",
+    "viewLink": "https://drive.google.com/file/d/1TnFSZBWOPPxvJzmCQ5FFPbU109PMLjk5/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1TnFSZBWOPPxvJzmCQ5FFPbU109PMLjk5&export=download",
     "fileContent": "/documents/parcels-map-1-19.pdf"
   },
   {
     "id": "8",
     "title": "Street Map of Private Roads",
     "description": "Street Map of the private roads of the Riverwood Ranch with their common names.",
-    "type": "map",
     "uploadDate": "2024-01-01",
+    "viewLink": "https://drive.google.com/file/d/19O-utM6XXc-BGI39_Az8V1Hyu22_1LcU/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=19O-utM6XXc-BGI39_Az8V1Hyu22_1LcU&export=download",
     "fileContent": "/documents/street-map-private-roads.pdf"
   },
   {
     "id": "9",
     "title": "By-Laws of Riverwood Ranch Mutual Water Company - 2017",
     "description": "By-Laws of the Riverwood Ranch Mutual Water Company revised and approved Feb 15, 2017.",
-    "type": "bylaw",
     "uploadDate": "2017-02-15",
+    "viewLink": "https://drive.google.com/file/d/1cfqUSMddoRvrU-oZfXdOG0ZTM3JH1OaB/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1cfqUSMddoRvrU-oZfXdOG0ZTM3JH1OaB&export=download",
     "fileContent": "/documents/bylaws-2017.pdf"
   },
   {
     "id": "10",
     "title": "Special Use Permit - October 12, 1976",
     "description": "Special use permit issued October 12, 1976 to the Riverwood Ranch by the U.S. Department of Agriculture (and then revoked and issued to the City of Los Angeles) authorizing use of Government land located in T. 2 N., R. 14 W., S.B.M. Section 2 for water supply system and road right-of-way.",
-    "type": "permit",
     "uploadDate": "1976-10-12",
+    "viewLink": "https://drive.google.com/file/d/1QozR_WmZ61JV_Ya3yKY4j7x4iXKklGSm/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1QozR_WmZ61JV_Ya3yKY4j7x4iXKklGSm&export=download",
     "fileContent": "/documents/special-use-permit-1976.pdf"
   },
   {
     "id": "11",
     "title": "Message to Members - Road Maintenance Assessments",
     "description": "Message to the Member of the Riverwood Ranch Mutual Water Company, a California corporation, concerning timely payment of Road Maintenance Assessments.",
-    "type": "notice",
     "uploadDate": "2024-01-01",
+    "viewLink": "https://drive.google.com/file/d/1D-SfjYmzac_9xm_2u8roM1AqpE1XcyhL/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1D-SfjYmzac_9xm_2u8roM1AqpE1XcyhL&export=download",
     "fileContent": "/documents/message-road-assessments.pdf"
   },
   {
     "id": "12",
     "title": "Policy Concerning Payment of Assessment Fees",
     "description": "Policy Concerning Payment ol Legally Required Assessment Fees.",
-    "type": "policy",
     "uploadDate": "2024-01-01",
+    "viewLink": "https://drive.google.com/file/d/1rFokSiZUQNDPKOCSiixSXOse907tSU0s/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1rFokSiZUQNDPKOCSiixSXOse907tSU0s&export=download",
     "fileContent": "/documents/assessment-fees-policy.pdf"
   },
   {
     "id": "13",
     "title": "Notice of Delinquency",
     "description": "Notice of Delinquency Issued by the Riverwood Ranch Mutual Water Company, a California corporation, for Non-Payment of Assessment and Related Charges.",
-    "type": "notice",
     "uploadDate": "2024-01-01",
+    "viewLink": "https://drive.google.com/file/d/1C_JUeOaIMWTLAvBEqPrL7JwxAlTVFUeK/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1C_JUeOaIMWTLAvBEqPrL7JwxAlTVFUeK&export=download",
     "fileContent": "/documents/notice-delinquency.pdf"
+  },
+  {
+    "id": "15",
+    "title": "Assessment Payment Guide",
+    "description": "Guide for Riverwood Ranch property owners on how to make assessment payments.",
+    "uploadDate": "2024-01-01",
+    "viewLink": "https://drive.google.com/file/d/1EfF31ex1KNi5gzBX2Bj5RBvBJwbzF7TN/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1EfF31ex1KNi5gzBX2Bj5RBvBJwbzF7TN&export=download",
+    "fileContent": "/documents/assessment-payment-guide.pdf"
+  },
+    {
+    "id": "16",
+    "title": "1986 Court Order Short Version",
+    "description": "Short version of the 1986 court order affecting Riverwood Ranch.",
+    "uploadDate": "2024-01-01",
+    "viewLink": "https://drive.google.com/file/d/14zzyPhworBbC-LOMh5-jo4lQFk6QjTQ5/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=14zzyPhworBbC-LOMh5-jo4lQFk6QjTQ5&export=download",
+    "fileContent": "/documents/1986-court-order-short-version.pdf"
+  },
+    {
+    "id": "17",
+    "title": "1986 Court Order Full Version",
+    "description": "Full version of the 1986 court order affecting Riverwood Ranch.",
+    "uploadDate": "2024-01-01",
+    "viewLink": "https://drive.google.com/file/d/1kghIFE6REn2VkhUNOVxf5xlleutmIOPz/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1kghIFE6REn2VkhUNOVxf5xlleutmIOPz&export=download",
+    "fileContent": "/documents/1986-court-order-full-version.pdf"
   }
 ]

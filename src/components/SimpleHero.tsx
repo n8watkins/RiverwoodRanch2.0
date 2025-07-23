@@ -21,9 +21,6 @@ export default function SimpleHero() {
     return () => clearInterval(interval);
   }, []);
 
-  const scrollToContact = () => {
-    scrollToElement("contact");
-  };
 
   return (
     <section 

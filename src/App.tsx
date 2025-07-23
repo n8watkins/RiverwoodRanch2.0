@@ -1,7 +1,6 @@
 import { Switch, Route } from "wouter";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
-import ScrollToTop from "@/components/ScrollToTop";
 
 function Router() {
   return (
@@ -16,7 +15,6 @@ function App() {
   return (
     <>
       <Router />
-      <ScrollToTop />
     </>
   );
 }

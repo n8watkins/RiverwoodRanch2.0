@@ -1,7 +1,4 @@
 import { 
-  SquareEqual, 
-  Users, 
-  TrafficCone, 
   ChevronRight,
   Map,
   FileText
@@ -10,7 +7,6 @@ import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 export default function About() {
   const { ref: sectionRef, isVisible: sectionVisible } = useScrollAnimation();
-  const { ref: cardsRef, isVisible: cardsVisible } = useScrollAnimation();
 
   return (
     <section id="about" className="section-padding bg-[var(--ranch-cream-100)]" ref={sectionRef}>
@@ -58,10 +54,7 @@ arise.
             <div className="flex flex-col sm:flex-row gap-4 mt-6">
               <button 
                 onClick={() => {
-                  const element = document.getElementById("contact");
-                  if (element) {
-                    element.scrollIntoView({ behavior: "smooth" });
-                  }
+                  window.open("https://drive.google.com/file/d/19O-utM6XXc-BGI39_Az8V1Hyu22_1LcU/view", "_blank");
                 }}
                 className="btn-outline"
               >

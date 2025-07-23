@@ -35,16 +35,26 @@ export default function Document() {
                   
                   <div className="flex gap-3 mt-auto">
                     <button 
-                      onClick={() => {}}
-                      className="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-white border border-[var(--ranch-green-500)] text-[var(--ranch-green-600)] rounded-lg hover:bg-[var(--ranch-green-50)] transition-colors text-sm font-medium"
+                      onClick={() => {
+                        if (doc.viewLink) {
+                          window.open(doc.viewLink, '_blank');
+                        }
+                      }}
+                      disabled={!doc.viewLink}
+                      className="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-white border border-[var(--ranch-green-500)] text-[var(--ranch-green-600)] rounded-lg hover:bg-[var(--ranch-green-50)] transition-colors text-sm font-medium disabled:opacity-50 disabled:cursor-not-allowed"
                     >
                       <Eye size={16} />
                       View
                     </button>
                     
                     <button 
-                      onClick={() => {}}
-                      className="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-[var(--ranch-green-500)] text-white rounded-lg hover:bg-[var(--ranch-green-600)] transition-colors text-sm font-medium"
+                      onClick={() => {
+                        if (doc.downloadLink) {
+                          window.location.href = doc.downloadLink;
+                        }
+                      }}
+                      disabled={!doc.downloadLink}
+                      className="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-[var(--ranch-green-500)] text-white rounded-lg hover:bg-[var(--ranch-green-600)] transition-colors text-sm font-medium disabled:opacity-50 disabled:cursor-not-allowed"
                     >
                       <Download size={16} />
                       Download

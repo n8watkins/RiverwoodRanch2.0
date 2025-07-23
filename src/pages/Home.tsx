@@ -5,7 +5,6 @@ import RanchInfo from "@/components/RanchInfo";
 import FAQ from "@/components/FAQ";
 import Document from "@/components/Document";
 import Footer from "@/components/Footer";
-import ScrollToTop from "@/components/ScrollToTop";
 
 export default function Home() {
   return (
@@ -19,7 +18,6 @@ export default function Home() {
         <Document />
       </main>
       <Footer />
-      <ScrollToTop />
     </div>
   );
 }
