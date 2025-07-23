@@ -9,7 +9,7 @@ export default function FAQ() {
   const faqs = [
     {
       question: "When is my assessment payment due before they become delinquent?",
-      answer: "Assesments are delinquent if not payed within 45 days of the Ranch's Annual Shareholders Meeting Assessment payments are typically due annually. "
+      answer: "Assesments are delinquent if not payed within 45 days of the Ranch's Annual Shareholders Meeting. Assessment payments are typically due annually."
     },
        {
       question: "If I pay late what are the penalties?",

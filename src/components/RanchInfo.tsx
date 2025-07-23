@@ -32,7 +32,16 @@ export default function RanchInfo() {
                 }}
                 className="btn-outline"
                 >
-                View Assessment Policies
+                View Assessment Policy
+                <ChevronRight className="ml-2" size={20} />
+              </button>
+               <button 
+                onClick={() => {
+                  window.open("https://drive.google.com/file/d/1rFokSiZUQNDPKOCSiixSXOse907tSU0s/view", "_blank");
+                }}
+                className="btn-outline"
+                >
+                Message to Ranch Members
                 <ChevronRight className="ml-2" size={20} />
               </button>
                <button 
