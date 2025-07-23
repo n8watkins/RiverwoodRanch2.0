@@ -27,39 +27,39 @@ export default function Document() {
                   style={{ animationDelay: `${index * 0.1}s` }}
                 >
                   <div className="flex-grow">
-                    <h4 className="font-semibold text-[var(--ranch-green-600)] mb-1">{doc.title}</h4>
+                    <h4 className="text-lg font-semibold text-[var(--ranch-green-600)] mb-1">{doc.title}</h4>
                     <p className="text-sm text-[var(--ranch-cream-800)] mb-4 leading-relaxed">
                       {doc.description}
                     </p>
                   </div>
-                  
-                  <div className="flex gap-3 mt-auto">
-                    <button 
-                      onClick={() => {
-                        if (doc.viewLink) {
-                          window.open(doc.viewLink, '_blank');
-                        }
-                      }}
-                      disabled={!doc.viewLink}
-                      className="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-white border border-[var(--ranch-green-500)] text-[var(--ranch-green-600)] rounded-lg hover:bg-[var(--ranch-green-50)] transition-colors text-sm font-medium disabled:opacity-50 disabled:cursor-not-allowed"
-                    >
-                      <Eye size={16} />
-                      View
-                    </button>
                     
-                    <button 
-                      onClick={() => {
-                        if (doc.downloadLink) {
-                          window.location.href = doc.downloadLink;
-                        }
-                      }}
-                      disabled={!doc.downloadLink}
-                      className="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-[var(--ranch-green-500)] text-white rounded-lg hover:bg-[var(--ranch-green-600)] transition-colors text-sm font-medium disabled:opacity-50 disabled:cursor-not-allowed"
-                    >
-                      <Download size={16} />
-                      Download
-                    </button>
-                  </div>
+                    <div className="flex gap-3 mt-auto">
+                      <button 
+                        onClick={() => {
+                          if (doc.viewLink) {
+                            window.open(doc.viewLink, '_blank');
+                          }
+                        }}
+                        disabled={!doc.viewLink}
+                        className="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-white border border-[var(--ranch-green-500)] text-[var(--ranch-green-600)] rounded-lg hover:bg-[var(--ranch-green-50)] transition-colors text-sm font-medium disabled:opacity-50 disabled:cursor-not-allowed"
+                      >
+                        <Eye size={16} />
+                        View
+                      </button>
+                      
+                      <button 
+                        onClick={() => {
+                          if (doc.downloadLink) {
+                            window.location.href = doc.downloadLink;
+                          }
+                        }}
+                        disabled={!doc.downloadLink}
+                        className="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-[var(--ranch-green-500)] text-white rounded-lg hover:bg-[var(--ranch-green-600)] transition-colors text-sm font-medium disabled:opacity-50 disabled:cursor-not-allowed"
+                      >
+                        <Download size={16} />
+                        Download
+                      </button>
+                    </div>
                 </div>
               ))}
             </div>

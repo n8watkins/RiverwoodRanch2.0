@@ -24,7 +24,7 @@ export default function RanchInfo() {
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div className={`scroll-animate scroll-slide-up ${duesVisible ? 'visible' : ''}`}>
-              <div className="rounded-xl overflow-hidden shadow-xl h-64 md:h-80 lg:h-96">
+              <div className="rounded-xl overflow-hidden shadow-xl h-64 md:h-80 lg:h-96 transform hover:scale-105 transition-transform duration-300">
                 <img 
                   src="/images/ranch/gate-photo.png" 
                   alt="Ranch gate entrance" 
@@ -65,7 +65,7 @@ export default function RanchInfo() {
                 
                 <button 
                   onClick={() => {
-                    window.open("https://drive.google.com/file/d/1EfF31ex1KNi5gzBX2Bj5RBvBJwbzF7TN/view?usp=sharing", "_blank");
+                    window.open("https://drive.google.com/file/d/1nt7tRXgU0nLrdIQvHCOA5BKVA-KouRu9/view?usp=sharing", "_blank");
                   }}
                   className="btn-outline w-full sm:w-auto"
                   >
@@ -92,8 +92,8 @@ export default function RanchInfo() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div className={`scroll-animate scroll-slide-up ${participationVisible ? 'visible' : ''}`}>
             <div className=" pt-4">
-                  <h5 className="font-medium text-[var(--ranch-cream-800)] mb-3">Meeting Agenda:</h5>
-                  <ul className="space-y-2 text-[var(--ranch-cream-700)]">
+                  <h4 className="text-lg xl:text-xl font-semibold text-[var(--ranch-cream-800)] mb-4">Meeting Agenda:</h4>
+                  <ul className="space-y-3 text-base xl:text-lg text-[var(--ranch-cream-700)]">
                     <li className="flex items-start">
                       <ChevronRight className="text-[var(--ranch-green-500)] mr-2 mt-0.5 flex-shrink-0" size={16} />
                       Election of officers for the year
@@ -156,7 +156,7 @@ export default function RanchInfo() {
                     </button>
                     <button 
                       onClick={() => {
-                        window.open("#", "_blank");
+                        window.open("https://drive.google.com/file/d/1fWU0DYRxK4KqDRbeIBZneSUjNt9wo3PI/view", "_blank");
                       }}
                       className="btn-outline"
                     >
@@ -191,60 +191,74 @@ export default function RanchInfo() {
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div className={`scroll-animate scroll-slide-up ${historyVisible ? 'visible' : ''}`}>
-              <h3 className="heading-4 mb-4">Legal Framework</h3>
               <div className="bg-white rounded-xl p-6 shadow-lg border border-[var(--ranch-cream-300)]">
+                <h3 className="heading-4 mb-4">Legal Framework</h3>
                 <h2 className="text-xl font-semibold text-[var(--ranch-cream-800)] mb-6">
                   The payment of Ranch assessments is mandated by the California Civil Code.
                 </h2>
+                <button 
+                  onClick={() => {
+                    window.open("https://drive.google.com/file/d/1your-board-memorandum-link/view", "_blank");
+                  }}
+                  className="btn-outline w-full mb-6"
+                >
+                  2008 Memorandum
+                  <ChevronRight className="ml-2" size={20} />
+                </button>
+                
+                <p className="text-sm text-[var(--ranch-cream-600)] italic mb-4">
+                  For your reference, the "2008 Memorandum" provides  detailed analysis of the legal documents below.
+                </p>
+                
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <button 
                     onClick={() => {
                       window.open("https://drive.google.com/file/d/14zzyPhworBbC-LOMh5-jo4lQFk6QjTQ5/view?usp=sharing", "_blank");
                     }}
-                    className="btn-outline w-full"
+                    className="btn-outline w-full !px-3 text-sm"
                   >
-                    View Court Order*
+                    1986 Court Order*
                     <ChevronRight className="ml-2" size={20} />
                   </button>
                   <button 
                     onClick={() => {
                       window.open("https://drive.google.com/file/d/1dOVfG9MYIM2PAKYITpciOHGT9IoGC5C7/view", "_blank");
                     }}
-                    className="btn-outline w-full"
+                    className="btn-outline w-full !px-3 text-sm"
                   >
-                    Deed
+                    1947 Easement Deed
                     <ChevronRight className="ml-2" size={20} />
                   </button>
                   <button 
                     onClick={() => {
                       window.open("https://drive.google.com/file/d/1m8yHdsCOzEn6_kG5cc0qD6B7zxgJT2GN/view", "_blank");
                     }}
-                    className="btn-outline w-full"
+                    className="btn-outline w-full !px-3 text-sm"
                   >
-                    Indenture
+                    1949 Indenture
                     <ChevronRight className="ml-2" size={20} />
                   </button>
                   <button 
                     onClick={() => {
                       window.open("https://drive.google.com/file/d/14bKxgamH4FVVAMZ9dK6r_YU8HOiOXyDd/view", "_blank");
                     }}
-                    className="btn-outline w-full"
+                    className="btn-outline w-full !px-3 text-sm"
                   >
-                    Amendment of Articles
+                    1949 Amendment of Articles
                     <ChevronRight className="ml-2" size={20} />
                   </button>
-                 
                 </div>
-                 <p className="mt-4 italic ">*Full Version of 1986 Court Order available in Quick Document Access</p>
+                
+                <p className="mt-4 italic">*Full Version of 1986 Court Order available in <a href="#document" className="text-[var(--ranch-green-600)] hover:text-[var(--ranch-green-700)] underline">Quick Document Access</a></p>
               </div>
             </div>
             
             <div className={`scroll-animate scroll-slide-up ${historyVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
-              <div className="rounded-xl overflow-hidden shadow-lg h-64 md:h-80">
+              <div className="rounded-xl overflow-hidden shadow-lg h-80 md:h-96 lg:h-[500px] transform hover:scale-105 transition-transform duration-300">
                 <img 
                   src="/images/ranch/tractor.jpg" 
                   alt="Ranch maintenance tractor" 
-                  className="object-cover w-full h-full"
+                  className="object-cover object-center w-full h-full"
                 />
               </div>
             </div>

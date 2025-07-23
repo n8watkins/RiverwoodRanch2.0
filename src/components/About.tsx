@@ -43,7 +43,7 @@ arise.
           </div>
           
           <div className={`lg:w-1/2 scroll-animate scroll-slide-up ${sectionVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
-            <div className="rounded-xl overflow-hidden shadow-xl h-[26rem] mb-8 transform hover:scale-105 transition-transform duration-300">
+            <div className="rounded-xl overflow-hidden shadow-xl h-[32rem] mb-8 transform hover:scale-105 transition-transform duration-300">
               <img 
                 src="/images/ranch/20250413_112024.jpg" 
                 alt="Ranch private roads and pathways" 

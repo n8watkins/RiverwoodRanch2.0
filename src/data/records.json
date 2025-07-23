@@ -2,7 +2,7 @@
   
     {
     "id": "14",
-    "title": "Full Deed",
+    "title": "1947 Easement Deed",
     "description": "Easement Deed, dated 10 June 1947, that created Riverwood Ranch private road parcels 1-19 (recorded on June 17, 1947, as Instrument No. 2384 in Book 24661, Page 323, in Official Records County of Los Angeles).",
     "uploadDate": "1947-06-17",
     "viewLink": "https://drive.google.com/file/d/1dOVfG9MYIM2PAKYITpciOHGT9IoGC5C7/view?usp=sharing",
@@ -12,7 +12,7 @@
  
   {
     "id": "4",
-    "title": "Indenture - June 6, 1949",
+    "title": "1949 Indenture",
     "description": "Indenture made 6 June 1949 pursuant to which private road parcels 1-19 transferred to Riverwood Ranch Mutual Water Company, a California corporation (recorded on Jan 19, 1950, as Document No. 2552 in Book 31919, Page 14, in Official Records County of Los Angeles).",
     "uploadDate": "1950-01-19",
     "viewLink": "https://drive.google.com/file/d/1m8yHdsCOzEn6_kG5cc0qD6B7zxgJT2GN/view?usp=sharing",
@@ -21,7 +21,7 @@
   },
   {
     "id": "5",
-    "title": "Certificate of Amendment to Articles of Incorporation - January 4, 1949",
+    "title": "1949 Amendment of Articles",
     "description": "Certificate of Amendment to Articles of Incorporation of Riverwood Ranch Mutual Water Company execute January 4, 1949 (pursuant to which the corporation authorized acceptance of private roads rights of way located on the Riverwood Ranch).",
     "uploadDate": "1949-01-04",
     "viewLink": "https://drive.google.com/file/d/14bKxgamH4FVVAMZ9dK6r_YU8HOiOXyDd/view?usp=sharing",
@@ -30,7 +30,7 @@
   },
   {
     "id": "6",
-    "title": "Board Memorandum - February 12, 2009",
+    "title": "2008 Memorandum",
     "description": "Memorandum dated 2-12-09 to the Board of Directors of Riverwood Ranch MWC (the \"Corporation\") describing the nature of the Corporation's legal control over the private roads and the historical background that undergirds such legal control.",
     "uploadDate": "2009-02-12",
     "viewLink": "https://drive.google.com/file/d/1e1lgSTABLrnnqelCPDycslbhNXMF-4yc/view?usp=sharing",
@@ -75,7 +75,7 @@
   },
   {
     "id": "11",
-    "title": "Message to Members - Road Maintenance Assessments",
+    "title": "Message Regarding Prompt Payment - Road Maintenance Assessments",
     "description": "Message to the Member of the Riverwood Ranch Mutual Water Company, a California corporation, concerning timely payment of Road Maintenance Assessments.",
     "uploadDate": "2024-01-01",
     "viewLink": "https://drive.google.com/file/d/1D-SfjYmzac_9xm_2u8roM1AqpE1XcyhL/view?usp=sharing",
@@ -105,8 +105,8 @@
     "title": "Assessment Payment Guide",
     "description": "Guide for Riverwood Ranch property owners on how to make assessment payments.",
     "uploadDate": "2024-01-01",
-    "viewLink": "https://drive.google.com/file/d/1EfF31ex1KNi5gzBX2Bj5RBvBJwbzF7TN/view?usp=sharing",
-    "downloadLink": "https://drive.google.com/uc?id=1EfF31ex1KNi5gzBX2Bj5RBvBJwbzF7TN&export=download",
+    "viewLink": "https://drive.google.com/file/d/1nt7tRXgU0nLrdIQvHCOA5BKVA-KouRu9/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1nt7tRXgU0nLrdIQvHCOA5BKVA-KouRu9&export=download",
     "fileContent": "/documents/assessment-payment-guide.pdf"
   },
     {
@@ -126,5 +126,14 @@
     "viewLink": "https://drive.google.com/file/d/1kghIFE6REn2VkhUNOVxf5xlleutmIOPz/view?usp=sharing",
     "downloadLink": "https://drive.google.com/uc?id=1kghIFE6REn2VkhUNOVxf5xlleutmIOPz&export=download",
     "fileContent": "/documents/1986-court-order-full-version.pdf"
+  },
+    {
+    "id": "18",
+    "title": "Proxy Form",
+    "description": "Form for shareholders meeting to vote on behalf of a property owner.",
+    "uploadDate": "2024-01-01",
+    "viewLink": "https://drive.google.com/file/d/1fWU0DYRxK4KqDRbeIBZneSUjNt9wo3PI/view?usp=sharing",
+    "downloadLink": "https://drive.google.com/uc?id=1fWU0DYRxK4KqDRbeIBZneSUjNt9wo3PI&export=download",
+    "fileContent": "/documents/proxy-form.pdf"
   }
 ]
