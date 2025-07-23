@@ -2,7 +2,8 @@ import SimpleNavbar from "@/components/SimpleNavbar";
 import SimpleHero from "@/components/SimpleHero";
 import About from "@/components/About";
 import RanchInfo from "@/components/RanchInfo";
-import Contact from "@/components/Contact";
+import FAQ from "@/components/FAQ";
+import Document from "@/components/Document";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 
@@ -14,7 +15,8 @@ export default function Home() {
         <SimpleHero />
         <About />
         <RanchInfo />
-        <Contact />
+        <FAQ />
+        <Document />
       </main>
       <Footer />
       <ScrollToTop />

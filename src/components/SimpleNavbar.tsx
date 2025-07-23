@@ -5,15 +5,13 @@ import { scrollToElement } from "@/lib/utils";
 
 // Links for scrolling within the homepage
 const scrollLinks = [
+  { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
   { name: "Ranch Info", href: "#ranch-info" },
-  { name: "Contact", href: "#contact" },
+  { name: "Documents", href: "#document" },
 ];
 
-// Links for navigating to separate pages
-const pageLinks = [
-  { name: "Records", href: "/records" },
-];
+
 
 export default function SimpleNavbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -50,9 +48,18 @@ export default function SimpleNavbar() {
       <div className="container-ranch px-4 py-2">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="text-2xl font-bold text-[var(--ranch-gold-500)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 py-3">
+          <button 
+            onClick={() => {
+              if (isHomePage) {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              } else {
+                window.location.href = "/";
+              }
+            }}
+            className="text-2xl font-bold text-[var(--ranch-gold-500)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 py-3 bg-transparent border-none cursor-pointer"
+          >
             Riverwood Ranch
-          </Link>
+          </button>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex space-x-8">
@@ -67,16 +74,7 @@ export default function SimpleNavbar() {
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[var(--ranch-gold-400)] transition-all duration-300 group-hover:w-full"></span>
               </a>
             ))}
-            {pageLinks.map((link) => (
-              <Link
-                key={link.name}
-                href={link.href}
-                className="text-white hover:text-[var(--ranch-gold-400)] transition-all duration-300 font-medium relative group py-3 px-3"
-              >
-                {link.name}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[var(--ranch-gold-400)] transition-all duration-300 group-hover:w-full"></span>
-              </Link>
-            ))}
+          
           </nav>
 
           {/* Mobile menu button */}
@@ -102,16 +100,7 @@ export default function SimpleNavbar() {
                   {link.name}
                 </a>
               ))}
-              {pageLinks.map((link) => (
-                <Link
-                  key={link.name}
-                  href={link.href}
-                  className="text-white hover:text-[var(--ranch-gold-400)] transition-colors duration-300 font-medium py-3 px-4 rounded-lg hover:bg-[var(--ranch-green-600)]"
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  {link.name}
-                </Link>
-              ))}
+              
             </div>
           </nav>
         )}

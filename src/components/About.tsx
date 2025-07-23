@@ -1,15 +1,11 @@
 import { 
-  Home, 
   SquareEqual, 
-  Network, 
-  MapPin, 
-  Shield, 
   Users, 
-  Leaf, 
   TrafficCone, 
-  ChevronRight
+  ChevronRight,
+  Map,
+  FileText
 } from "lucide-react";
-import { scrollToElement } from "@/lib/utils";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 export default function About() {
@@ -21,102 +17,78 @@ export default function About() {
       <div className="container-ranch">
         <div className="flex flex-col lg:flex-row gap-16">
           <div className={`lg:w-1/2 scroll-animate scroll-slide-up ${sectionVisible ? 'visible' : ''}`}>
-            <h2 className="heading-2 mb-8">About Riverwood Ranch</h2>
+            <h2 className="heading-2 mb-8 text-center">About Riverwood Ranch</h2>
             <div className="space-y-6 text-[var(--ranch-cream-800)] leading-relaxed">
               <p>
-                Riverwood Ranch is a private community based corporation established in 1947 to maintain the private roads serving 37 properties in Sunland, California. Located adjacent to the Angeles National Forest, at the base of the beautiful San Gabriel Mountains, in the City of Los Angeles, the Ranch combines the tranquility of nature with the convenience of city proximity.
+                The Riverwood Ranch (the "Ranch") is a California corporation established in 1947 to maintain
+                1-1/2 miles of private roads serving 37 properties in Sunland, California. The Ranch consists of
+                about 100 acres of land and is situated adjacent to the Angeles National Forest, in the City of
+                Los Angeles.
               </p>
               
-             
-            </div>
-            
-            <div className={`bg-white p-6 rounded-xl border border-[var(--ranch-cream-300)] shadow-lg mt-8 scroll-animate scroll-scale-in ${sectionVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.3s' }}>
-              <h3 className="heading-4 mb-4 text-[var(--ranch-green-600)]">Our Mission</h3>
-              <p className="text-[var(--ranch-cream-800)] leading-relaxed">
-                To maintain and improve the shared roadways and common areas of Riverwood Ranch, ensuring safe access for all property owners while preserving the natural environment and fostering a sense of community.
+              
+              <p>
+                Each year, normally in February, the Ranch holds a general meeting of its members to elect
+corporate officers and vote on proposed expenditures and annual member assessments.  In
+2025 the annual member assessments were set at $800 per property.  The amount of annual
+assessment can be expected to increase from year to year based on inflationary costs.  Special
+assessments can also be levied from time to time based on unexpected exigencies that might
+arise.
               </p>
+              <div className="bg-[var(--ranch-green-50)] border-l-4 border-[var(--ranch-green-500)] p-4 rounded-r-lg">
+                <h3 className="font-semibold text-[var(--ranch-green-700)] mb-2">Ranch's Mission</h3>
+                <p className="text-[var(--ranch-cream-800)] italic">
+                  The Ranch's mission is to maintain its private roads and common areas (including gates) so as to 
+                  ensure safe access for all Ranch property owners and residents.
+                </p>
+              </div>
             </div>
+
           </div>
           
           <div className={`lg:w-1/2 scroll-animate scroll-slide-up ${sectionVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
-            <div className="rounded-xl overflow-hidden shadow-xl h-80 mb-8 transform hover:scale-105 transition-transform duration-300">
+            <div className="rounded-xl overflow-hidden shadow-xl h-[26rem] mb-8 transform hover:scale-105 transition-transform duration-300">
               <img 
-                src="/images/ranch/20250413_111926.jpg" 
-                alt="Beautiful view of Riverwood Ranch community" 
+                src="/images/ranch/20250413_112024.jpg" 
+                alt="Ranch private roads and pathways" 
                 className="object-cover w-full h-full"
               />
             </div>
             
-          </div>
-        </div>
-        
-        {/* Service Cards Row */}
-        <div className="mt-16" ref={cardsRef}>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className={`bg-white p-6 rounded-xl shadow-lg border border-[var(--ranch-cream-300)] hover:shadow-xl transition-all duration-300 hover:-translate-y-1 scroll-animate scroll-scale-in ${cardsVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.1s' }}>
-              <div className="flex items-center mb-4">
-                <SquareEqual className="text-[var(--ranch-green-500)] mr-3 flex-shrink-0" size={24} />
-                <h4 className="font-semibold text-[var(--ranch-green-700)] text-lg">Dues Collection</h4>
-              </div>
-              <p className="text-[var(--ranch-cream-700)] leading-relaxed mb-4">Efficient management of community dues to fund essential maintenance operations.</p>
+            <div className="flex flex-col sm:flex-row gap-4 mt-6">
               <button 
                 onClick={() => {
-                  // Navigate directly to dues section
-                  const duesSection = document.querySelector('[data-section="dues"]');
-                  if (duesSection) {
-                    duesSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                  const element = document.getElementById("contact");
+                  if (element) {
+                    element.scrollIntoView({ behavior: "smooth" });
                   }
                 }}
-                className="text-[var(--ranch-green-600)] hover:text-[var(--ranch-green-700)] font-medium inline-flex items-center gap-1 transition-all duration-300 group"
+                className="btn-outline"
               >
-                Learn More 
-                <ChevronRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                <Map className="mr-2" size={20} />
+                View Road Maps
+                <ChevronRight className="ml-2" size={20} />
+              </button>
+              
+              <button 
+                onClick={() => {
+                  const element = document.getElementById("contact");
+                  if (element) {
+                    element.scrollIntoView({ behavior: "smooth" });
+                  }
+                }}
+                className="btn-outline"
+              >
+                <FileText className="mr-2" size={20} />
+                View Documents
+                <ChevronRight className="ml-2" size={20} />
               </button>
             </div>
             
-            <div className={`bg-white p-6 rounded-xl shadow-lg border border-[var(--ranch-cream-300)] hover:shadow-xl transition-all duration-300 hover:-translate-y-1 scroll-animate scroll-scale-in ${cardsVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.3s' }}>
-              <div className="flex items-center mb-4">
-                <TrafficCone className="text-[var(--ranch-green-500)] mr-3 flex-shrink-0" size={24} />
-                <h4 className="font-semibold text-[var(--ranch-green-700)] text-lg">Road Maintenance</h4>
-              </div>
-              <p className="text-[var(--ranch-cream-700)] leading-relaxed mb-4">Regular upkeep and improvement of all shared roadways within the ranch property.</p>
-              <button 
-                onClick={() => {
-                  // Navigate directly to roads section
-                  const roadsSection = document.querySelector('[data-section="roads"]');
-                  if (roadsSection) {
-                    roadsSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                  }
-                }}
-                className="text-[var(--ranch-green-600)] hover:text-[var(--ranch-green-700)] font-medium inline-flex items-center gap-1 transition-all duration-300 group"
-              >
-                Learn More 
-                <ChevronRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-              </button>
-            </div>
-            
-            <div className={`bg-white p-6 rounded-xl shadow-lg border border-[var(--ranch-cream-300)] hover:shadow-xl transition-all duration-300 hover:-translate-y-1 scroll-animate scroll-scale-in ${cardsVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.5s' }}>
-              <div className="flex items-center mb-4">
-                <Users className="text-[var(--ranch-green-500)] mr-3 flex-shrink-0" size={24} />
-                <h4 className="font-semibold text-[var(--ranch-green-700)] text-lg">Community Participation</h4>
-              </div>
-              <p className="text-[var(--ranch-cream-700)] leading-relaxed mb-4">Encouraging active involvement of all residents in community events and decision-making processes.</p>
-              <button 
-                onClick={() => {
-                  // Navigate directly to participation section
-                  const participationSection = document.querySelector('[data-section="participation"]');
-                  if (participationSection) {
-                    participationSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                  }
-                }}
-                className="text-[var(--ranch-green-600)] hover:text-[var(--ranch-green-700)] font-medium inline-flex items-center gap-1 transition-all duration-300 group"
-              >
-                Learn More 
-                <ChevronRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-              </button>
-            </div>
           </div>
         </div>
+
+
       </div>
     </section>
   );

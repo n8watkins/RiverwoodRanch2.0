@@ -50,38 +50,28 @@ export default function SimpleHero() {
       </div>
 
       <div className="absolute inset-0 bg-gradient-to-r from-[var(--ranch-green-800)] from-20% via-[var(--ranch-green-700)]/80 via-60% to-[var(--ranch-green-600)]/30 to-80%"></div>
-      <div className="container-ranch relative z-10 text-white">
-        <div className="max-w-3xl animate-slide-up text-left">
+      <div className="container-ranch-left relative z-10 text-white">
+        <div className="animate-slide-up text-left ">
           <h1 className="heading-1 text-white mb-6 leading-tight text-left">
-            Welcome to Riverwood Ranch
+            Welcome to <span className="text-[var(--ranch-gold-500)]">Riverwood Ranch</span>
           </h1>
-          <p className="text-xl md:text-2xl mb-8 leading-relaxed text-white/90 font-light text-left">
-            A serene community in the heart of Southern California
-          </p>
-         
+          <h2 className="mb-6">
+            A private community in Southern California.
+          </h2>
           <div className="flex flex-col sm:flex-row gap-4 justify-start">
             <button 
               className="bg-white text-[var(--ranch-green-600)] px-6 py-3 rounded-lg font-semibold hover:bg-[var(--ranch-cream-100)] transition-all duration-300 hover:-translate-y-0.5 animate-scale-in inline-flex items-center justify-center gap-2"
               onClick={() => scrollToElement('about')}
-              style={{ animationDelay: '0.6s' }}
+            
             >
               Learn More <ChevronRight className="h-4 w-4" />
-            </button>
-            
-            <button 
-              className="btn-secondary animate-scale-in"
-              onClick={scrollToContact}
-              style={{ animationDelay: '0.8s' }}
-            >
-              Contact Us
-              <ChevronRight className="ml-2 h-4 w-4" />
             </button>
           </div>
         </div>
       </div>
 
       {/* Carousel Indicators */}
-      <div className="absolute bottom-6 left-6 md:left-[var(--spacing-lg)] z-20">
+      <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 z-20">
         <div className="flex space-x-2">
           {ranchImages.map((_, index) => (
             <button

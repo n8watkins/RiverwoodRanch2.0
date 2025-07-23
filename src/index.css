@@ -296,12 +296,12 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--ranch-green-400);
+  background: var(--ranch-green-800);
   border-radius: var(--radius-md);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--ranch-green-500);
+  background: var(--ranch-green-700);
 }
 
 /* Responsive Typography */
@@ -329,6 +329,14 @@ body {
   margin: 0 auto;
   padding: 0 var(--spacing-lg);
 }
+
+.container-ranch-left {
+  max-width: 1400px;
+  margin-left: 35rem;      /* left‑aligned */
+  margin-right: auto;  /* allow free space on the right */
+  padding: 0 var(--spacing-lg);
+}
+
 
 @media (max-width: 768px) {
   .container-ranch {
