@@ -72,7 +72,11 @@ export default function FAQ() {
                     )}
                   </button>
                   
-                  {openFAQ === index && (
+                  <div 
+                    className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                      openFAQ === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+                    }`}
+                  >
                     <div className="px-6 pb-4">
                       <div className="border-t border-[var(--ranch-cream-300)] pt-4">
                         <p className="text-[var(--ranch-cream-800)] leading-relaxed">
@@ -80,7 +84,7 @@ export default function FAQ() {
                         </p>
                       </div>
                     </div>
-                  )}
+                  </div>
                 </div>
               ))}
             </div>

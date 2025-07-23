@@ -1,9 +1,6 @@
 import { 
   Users, 
   DollarSign, 
-  CreditCard, 
-  FileText, 
-  BookOpen,
   ChevronRight,
   Landmark
 } from "lucide-react";
@@ -14,13 +11,6 @@ export default function RanchInfo() {
   const { ref: duesRef, isVisible: duesVisible } = useScrollAnimation();
   const { ref: historyRef, isVisible: historyVisible } = useScrollAnimation();
 
-  const handleSectionClick = (link: string) => {
-    // For now, just scroll to contact since these pages don't exist yet
-    const element = document.getElementById("contact");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
 
   return (
     <div id="ranch-info">
@@ -37,14 +27,18 @@ export default function RanchInfo() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-4 justify-center">
               <button 
-                onClick={handleSectionClick}
+                onClick={() => {
+                  window.open("https://drive.google.com/file/d/1rFokSiZUQNDPKOCSiixSXOse907tSU0s/view", "_blank");
+                }}
                 className="btn-outline"
                 >
                 View Assessment Policies
                 <ChevronRight className="ml-2" size={20} />
               </button>
                <button 
-                onClick={handleSectionClick}
+                onClick={() => {
+                  window.open("https://drive.google.com/file/d/1EfF31ex1KNi5gzBX2Bj5RBvBJwbzF7TN/view?usp=sharing", "_blank");
+                }}
                 className="btn-outline"
                 >
                 How to Pay Assessments
@@ -123,7 +117,9 @@ export default function RanchInfo() {
                     
                   </div>
                    <button 
-                onClick={() => handleSectionClick("/bylaws")}
+                onClick={() => {
+                  window.open("https://drive.google.com/file/d/1cfqUSMddoRvrU-oZfXdOG0ZTM3JH1OaB/view", "_blank");
+                }}
                 className="btn-outline"
               >
                 View Ranch Bylaws
@@ -154,16 +150,49 @@ export default function RanchInfo() {
             <div className={`scroll-animate scroll-slide-up ${historyVisible ? 'visible' : ''}`}>
               <h3 className="heading-4 mb-4">Legal Framework</h3>
               <div className="bg-white rounded-xl p-6 shadow-lg border border-[var(--ranch-cream-300)]">
-                <p className="text-[var(--ranch-cream-800)] mb-4">
+                <p className="text-[var(--ranch-cream-800)] mb-6">
                   The payment of Ranch assessments is mandated by the California Civil Code.
                 </p>
-                <button 
-                  onClick={handleSectionClick}
-                  className="btn-outline w-full"
-                >
-                  View Court Orders and Legal Documents
-                  <ChevronRight className="ml-2" size={20} />
-                </button>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <button 
+                    onClick={() => {
+                      window.open("https://drive.google.com/file/d/14zzyPhworBbC-LOMh5-jo4lQFk6QjTQ5/view?usp=sharing", "_blank");
+                    }}
+                    className="btn-outline w-full"
+                  >
+                    View Court Order*
+                    <ChevronRight className="ml-2" size={20} />
+                  </button>
+                  <button 
+                    onClick={() => {
+                      window.open("https://drive.google.com/file/d/1dOVfG9MYIM2PAKYITpciOHGT9IoGC5C7/view", "_blank");
+                    }}
+                    className="btn-outline w-full"
+                  >
+                    Deed
+                    <ChevronRight className="ml-2" size={20} />
+                  </button>
+                  <button 
+                    onClick={() => {
+                      window.open("https://drive.google.com/file/d/1m8yHdsCOzEn6_kG5cc0qD6B7zxgJT2GN/view", "_blank");
+                    }}
+                    className="btn-outline w-full"
+                  >
+                    Indenture
+                    <ChevronRight className="ml-2" size={20} />
+                  </button>
+                  <button 
+                    onClick={() => {
+                      window.open("https://drive.google.com/file/d/14bKxgamH4FVVAMZ9dK6r_YU8HOiOXyDd/view", "_blank");
+                    }}
+                    className="btn-outline w-full"
+                  >
+                    Amendment of Articles
+                    <ChevronRight className="ml-2" size={20} />
+                  </button>
+                 
+                </div>
+                 <p className="mt-4 italic ">*Full Version of 1986 Court Order available in Quick Document Access</p>
               </div>
             </div>
             
