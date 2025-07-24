@@ -100,18 +100,20 @@ export default function SimpleHero() {
 
         {/* Carousel Indicators - Only show on desktop where carousel is visible */}
         <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 z-20 hidden sm:block">
-          <div className="flex space-x-2">
+          <div className="flex gap-1 bg-black/20 backdrop-blur-sm rounded-full px-2 py-1">
             {ranchImages.map((_, index) => (
               <button
                 key={index}
                 onClick={() => setCurrentImageIndex(index)}
-                className={`w-2 h-2 rounded-full transition-all duration-300 ${
+                className="w-11 h-11 p-4 flex items-center justify-center transition-all duration-300 hover:bg-black/10 rounded-full"
+                aria-label={`Go to image ${index + 1}`}
+              >
+                <span className={`block rounded-full transition-all duration-300 ${
                   index === currentImageIndex 
                     ? 'bg-[var(--ranch-gold-400)] w-3 h-3' 
-                    : 'bg-[var(--ranch-green-800)] hover:bg-[var(--ranch-green-700)]'
-                }`}
-                aria-label={`Go to image ${index + 1}`}
-              />
+                    : 'bg-[var(--ranch-green-800)] hover:bg-[var(--ranch-green-700)] w-2 h-2'
+                }`} />
+              </button>
             ))}
           </div>
         </div>
@@ -141,18 +143,20 @@ export default function SimpleHero() {
 
         {/* Carousel Indicators for mobile gallery */}
         <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 z-20">
-          <div className="flex space-x-2">
+          <div className="flex gap-1 bg-black/20 backdrop-blur-sm rounded-full px-2 py-1">
             {ranchImages.map((_, index) => (
               <button
                 key={index}
                 onClick={() => setCurrentImageIndex(index)}
-                className={`w-2 h-2 rounded-full transition-all duration-300 ${
+                className="w-11 h-11 p-4 flex items-center justify-center transition-all duration-300 hover:bg-black/10 rounded-full"
+                aria-label={`Go to image ${index + 1}`}
+              >
+                <span className={`block rounded-full transition-all duration-300 ${
                   index === currentImageIndex 
                     ? 'bg-[var(--ranch-gold-400)] w-3 h-3' 
-                    : 'bg-[var(--ranch-green-800)] hover:bg-[var(--ranch-green-700)]'
-                }`}
-                aria-label={`Go to image ${index + 1}`}
-              />
+                    : 'bg-[var(--ranch-green-800)] hover:bg-[var(--ranch-green-700)] w-2 h-2'
+                }`} />
+              </button>
             ))}
           </div>
         </div>

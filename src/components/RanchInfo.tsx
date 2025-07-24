@@ -37,9 +37,9 @@ export default function RanchInfo() {
             </div>
             
             <div className={`scroll-animate scroll-slide-up ${duesVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
-              <h2 className="text-xl font-semibold text-[var(--ranch-cream-800)] mb-6">
+              <p className="text-xl font-semibold text-[var(--ranch-cream-800)] mb-6">
                 All property owners on the Ranch are required to pay road assessment fees. See the Ranch Assessment Policy and the importance of prompt payment below.
-              </h2>
+              </p>
               <div className="space-y-6">
                 <div className="flex flex-col sm:flex-row gap-4">
                   <button 
@@ -88,14 +88,14 @@ export default function RanchInfo() {
             <Users className="text-[var(--ranch-green-500)] mr-4" size={36} />
             <h2 className="heading-2">Participation of Ranch Members in Corporate Activities</h2>
           </div>
-            <h2 className="text-xl font-semibold text-[var(--ranch-cream-800)] leading-relaxed mb-6">
+            <p className="text-xl font-semibold text-[var(--ranch-cream-800)] leading-relaxed mb-6">
                 All owners of properties located on the Ranch are automatically members of the Ranch 
                 corporation and are encouraged to attend the annual meetings.
-              </h2>
+              </p>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div className={`scroll-animate scroll-slide-up ${participationVisible ? 'visible' : ''}`}>
             <div className=" pt-4">
-                  <h4 className="text-lg xl:text-xl font-semibold text-[var(--ranch-cream-800)] mb-4">Meeting Agenda:</h4>
+                  <h3 className="text-lg xl:text-xl font-semibold text-[var(--ranch-cream-800)] mb-4">Meeting Agenda:</h3>
                   <ul className="space-y-3 text-base xl:text-lg text-[var(--ranch-cream-700)]">
                     <li className="flex items-start">
                       <ChevronRight className="text-[var(--ranch-green-500)] mr-2 mt-0.5 flex-shrink-0" size={16} />
@@ -123,7 +123,7 @@ export default function RanchInfo() {
             <div className={`scroll-animate scroll-slide-up ${participationVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
               <div className="bg-white rounded-xl p-6 shadow-lg border border-[var(--ranch-cream-300)]">
                 <div className="mb-4">
-                  <h4 className="text-lg font-semibold text-[var(--ranch-green-600)]">Annual Ranch Meeting</h4>
+                  <h3 className="text-lg font-semibold text-[var(--ranch-green-600)]">Annual Ranch Meeting</h3>
                   <span className="italic text-sm">(Meeting Time and Location are subject to change)</span>
                 </div>
                 <div className="space-y-4 mb-6">
@@ -196,9 +196,9 @@ export default function RanchInfo() {
             <div className={`scroll-animate scroll-slide-up ${historyVisible ? 'visible' : ''}`}>
               <div className="bg-white rounded-xl p-6 shadow-lg border border-[var(--ranch-cream-300)]">
                 <h3 className="heading-4 mb-4">Legal Framework</h3>
-                <h2 className="text-xl font-semibold text-[var(--ranch-cream-800)] mb-6">
+                <p className="text-xl font-semibold text-[var(--ranch-cream-800)] mb-6">
                   The payment of Ranch assessments is mandated by the California Civil Code.
-                </h2>
+                </p>
                 <button 
                   onClick={() => {
                     window.open("https://drive.google.com/file/d/1e1lgSTABLrnnqelCPDycslbhNXMF-4yc/view?usp=sharing", "_blank");

@@ -37,6 +37,11 @@
   --ranch-cream-800: #7a7167;
   --ranch-cream-900: #655d55;
   
+  /* Accessible contrast versions */
+  --ranch-cream-300-accessible: #f5f2ed;  /* Lighter for dark backgrounds */
+  --ranch-cream-400-accessible: #e8e4dc;  /* Lighter for dark backgrounds */
+  --ranch-gold-600-accessible: #a08319;   /* Darker gold for light backgrounds */
+  
   /* Semantic Colors */
   --ranch-error: #dc2626;
   --ranch-warning: #d97706;
@@ -108,12 +113,33 @@ p {
 
 /* Focus Styles */
 *:focus {
-  outline: 2px solid var(--ranch-green-400);
+  outline: 3px solid var(--ranch-green-500);
   outline-offset: 2px;
 }
 
 *:focus:not(:focus-visible) {
   outline: none;
+}
+
+/* Enhanced focus indicators for better accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--ranch-green-500);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(74, 124, 57, 0.2);
+  border-radius: 4px;
+}
+
+/* Dark background focus states */
+.bg-\\[var\\(--ranch-green-800\\)\\] a:focus-visible,
+.bg-\\[var\\(--ranch-green-800\\)\\] button:focus-visible,
+footer a:focus-visible,
+footer button:focus-visible {
+  outline-color: var(--ranch-gold-400);
+  box-shadow: 0 0 0 4px rgba(237, 197, 87, 0.3);
 }
 
 /* Button Base Styles */

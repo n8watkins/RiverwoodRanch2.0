@@ -51,11 +51,11 @@ export default function Footer() {
               <Sun className="text-[var(--ranch-gold-500)] mr-3" size={24} />
               <h2 className="text-xl font-bold">Riverwood Ranch</h2>
             </div>
-            <p className="text-[var(--ranch-cream-300)] text-sm leading-relaxed mb-4">
+            <p className="text-[var(--ranch-cream-300-accessible)] text-sm leading-relaxed mb-4">
               A private community corporation established in 1947 to maintain private roads serving 37 
               properties in Sunland, California.
             </p>
-            <div className="flex items-start justify-center md:justify-start text-sm text-[var(--ranch-cream-300)]">
+            <div className="flex items-start justify-center md:justify-start text-sm text-[var(--ranch-cream-300-accessible)]">
               <MapPin className="text-[var(--ranch-gold-500)] mr-2 mt-0.5 flex-shrink-0" size={16} />
               <span>Adjacent to Angeles National Forest<br />Sunland, CA</span>
             </div>
@@ -68,7 +68,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#home"
-                  className="text-[var(--ranch-cream-300)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 cursor-pointer flex items-center justify-center md:justify-start group"
+                  className="text-[var(--ranch-cream-300-accessible)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 cursor-pointer flex items-center justify-center md:justify-start group"
                   onClick={(e) => handleNavigation(e, "home")}
                 >
                   <span className="w-1 h-1 bg-[var(--ranch-gold-500)] rounded-full mr-3 transition-all duration-300 group-hover:w-2 group-hover:h-2"></span>
@@ -78,7 +78,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#about"
-                  className="text-[var(--ranch-cream-300)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 cursor-pointer flex items-center justify-center md:justify-start group"
+                  className="text-[var(--ranch-cream-300-accessible)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 cursor-pointer flex items-center justify-center md:justify-start group"
                   onClick={(e) => handleNavigation(e, "about")}
                 >
                   <span className="w-1 h-1 bg-[var(--ranch-gold-500)] rounded-full mr-3 transition-all duration-300 group-hover:w-2 group-hover:h-2"></span>
@@ -88,7 +88,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#ranch-info"
-                  className="text-[var(--ranch-cream-300)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 cursor-pointer flex items-center justify-center md:justify-start group"
+                  className="text-[var(--ranch-cream-300-accessible)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 cursor-pointer flex items-center justify-center md:justify-start group"
                   onClick={(e) => handleNavigation(e, "ranch-info")}
                 >
                   <span className="w-1 h-1 bg-[var(--ranch-gold-500)] rounded-full mr-3 transition-all duration-300 group-hover:w-2 group-hover:h-2"></span>
@@ -98,7 +98,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#faq"
-                  className="text-[var(--ranch-cream-300)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 cursor-pointer flex items-center justify-center md:justify-start group"
+                  className="text-[var(--ranch-cream-300-accessible)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 cursor-pointer flex items-center justify-center md:justify-start group"
                   onClick={(e) => handleNavigation(e, "faq")}
                 >
                   <span className="w-1 h-1 bg-[var(--ranch-gold-500)] rounded-full mr-3 transition-all duration-300 group-hover:w-2 group-hover:h-2"></span>
@@ -108,7 +108,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#document"
-                  className="text-[var(--ranch-cream-300)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 cursor-pointer flex items-center justify-center md:justify-start group"
+                  className="text-[var(--ranch-cream-300-accessible)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 cursor-pointer flex items-center justify-center md:justify-start group"
                   onClick={(e) => handleNavigation(e, "document")}
                 >
                   <span className="w-1 h-1 bg-[var(--ranch-gold-500)] rounded-full mr-3 transition-all duration-300 group-hover:w-2 group-hover:h-2"></span>
@@ -121,10 +121,10 @@ export default function Footer() {
 
         <div className="border-t border-[var(--ranch-green-600)] mt-8 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
-            <p className="text-sm text-[var(--ranch-cream-400)] mb-4 md:mb-0">
+            <p className="text-sm text-[var(--ranch-cream-400-accessible)] mb-4 md:mb-0">
               &copy; {new Date().getFullYear()} Riverwood Ranch Mutual Water Company. All rights reserved.
             </p>
-            <p className="text-xs text-[var(--ranch-cream-500)]">
+            <p className="text-xs text-[var(--ranch-cream-400-accessible)]">
               Established 1947 • Private Road Corporation
             </p>
           </div>
