@@ -68,7 +68,7 @@ export default function RanchInfo() {
                 
                 <button 
                   onClick={() => {
-                    window.open("https://drive.google.com/file/d/1nt7tRXgU0nLrdIQvHCOA5BKVA-KouRu9/view?usp=sharing", "_blank");
+                    window.open("https://drive.google.com/file/d/1GESVNnjHw6tm3EXwx8vO_q_TleuYG-yF/view?usp=sharing", "_blank");
                   }}
                   className="btn-outline w-full sm:w-auto"
                   >
