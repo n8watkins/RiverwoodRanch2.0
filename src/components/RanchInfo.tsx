@@ -198,16 +198,16 @@ export default function RanchInfo() {
                 </h2>
                 <button 
                   onClick={() => {
-                    window.open("https://drive.google.com/file/d/1your-board-memorandum-link/view", "_blank");
+                    window.open("https://drive.google.com/file/d/1e1lgSTABLrnnqelCPDycslbhNXMF-4yc/view?usp=sharing", "_blank");
                   }}
                   className="btn-outline w-full mb-6"
                 >
-                  2008 Memorandum
+                  2009 Memorandum
                   <ChevronRight className="ml-2" size={20} />
                 </button>
                 
                 <p className="text-sm text-[var(--ranch-cream-600)] italic mb-4">
-                  For your reference, the "2008 Memorandum" provides  detailed analysis of the legal documents below.
+                  For your reference, the "2009 Memorandum" provides  detailed analysis of the legal documents below.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

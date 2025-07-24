@@ -28,7 +28,7 @@ export default function SimpleHero() {
       {/* Hero Text Section - Full viewport on mobile */}
       <section 
         id="home" 
-        className="relative min-h-[60vh] sm:min-h-[70vh] md:min-h-[80vh] flex items-start animate-fade-in overflow-hidden mt-0"
+        className="relative min-h-screen sm:min-h-[70vh] md:min-h-[80vh] flex items-start animate-fade-in overflow-hidden mt-0"
         style={{ 
           marginTop: '0',
           backgroundColor: 'var(--ranch-green-800)'
@@ -65,10 +65,10 @@ export default function SimpleHero() {
 
             {/* Text Content */}
             <div className="text-center xs:text-center sm:text-left max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg xl:max-w-xl">
-              <h1 className="text-4xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
+              <h1 className="text-4xl sm:text-3xl md:text-4xl lg:text-4xl xl:text-5xl 2xl:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
                 Welcome to <br /><span className="text-[var(--ranch-gold-500)]">Riverwood Ranch</span>
               </h1>
-              <h2 className="text-lg sm:text-base md:text-lg lg:text-xl mb-4 sm:mb-6 font-medium">
+              <h2 className="text-lg sm:text-base md:text-lg lg:text-lg xl:text-xl 2xl:text-xl mb-4 sm:mb-6 font-medium">
                 A private community in <br className="block sm:hidden" />Southern California.
               </h2>
               <div className="flex flex-col sm:flex-row gap-4 xs:justify-center sm:justify-start">
@@ -86,7 +86,7 @@ export default function SimpleHero() {
               <img 
                 src="/images/ranch/tractor_yellow.png" 
                 alt="Yellow tractor" 
-                className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 lg:w-56 lg:h-56 xl:w-64 xl:h-64 object-contain"
+                className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 lg:w-48 lg:h-48 xl:w-52 xl:h-52 2xl:w-64 2xl:h-64 object-contain"
               />
             </div>
           </div>
