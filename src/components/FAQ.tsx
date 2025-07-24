@@ -13,7 +13,7 @@ export default function FAQ() {
     },
        {
       question: "If I pay late what are the penalties?",
-      answer: "Late payments may incur additional fees and interest charges. Details are set forth in the Ranch's 'Policy Concerning Payment of Legally Required Assessment Fees'."
+      answer: 'Late payments may incur additional fees and interest charges. Details are set forth in the Ranch\'s "Policy Concerning Payment of Legally Required Assessment Fees".'
     },
     
     {
