@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { useLocation } from "wouter";
+import { scrollToElementWithNavbarOffset } from "@/lib/utils";
 
 // Links for scrolling within the homepage
 const scrollLinks = [
@@ -25,17 +26,10 @@ export default function SimpleNavbar() {
     setIsMenuOpen(!isMenuOpen);
   };
 
-  const scrollToElement = (elementId: string) => {
-    const element = document.getElementById(elementId);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
   const handleNavigation = (e: React.MouseEvent<HTMLAnchorElement>, elementId: string) => {
     e.preventDefault();
     if (isHomePage) {
-      scrollToElement(elementId);
+      scrollToElementWithNavbarOffset(elementId);
     } else {
       window.location.href = `/#${elementId}`;
     }
@@ -50,7 +44,7 @@ export default function SimpleNavbar() {
           <button 
             onClick={() => {
               if (isHomePage) {
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                scrollToElementWithNavbarOffset("home");
               } else {
                 window.location.href = "/";
               }

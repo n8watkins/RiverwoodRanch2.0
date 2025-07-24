@@ -44,11 +44,11 @@ arise.
           </div>
           
           <div className={`lg:w-1/2 scroll-animate scroll-slide-up ${sectionVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
-            <div className="rounded-xl overflow-hidden shadow-xl h-[32rem] mb-8 transform hover:scale-105 transition-transform duration-300">
+            <div className="rounded-xl overflow-hidden shadow-xl h-64 md:h-96 lg:h-[32rem] mb-8 transform hover:scale-105 transition-transform duration-300">
               <OptimizedImage
                 src="/images/ranch/aboutRiverwood.webp" 
                 alt="About Riverwood Ranch" 
-                className="object-cover w-full h-full"
+                className="object-cover object-center w-full h-full"
                 loading="lazy"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
