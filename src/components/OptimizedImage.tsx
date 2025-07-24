@@ -34,9 +34,9 @@ export default function OptimizedImage({
       return canvas.toDataURL('image/webp').indexOf('image/webp') === 0;
     };
 
-    if (checkWebPSupport() && src.endsWith('.jpg')) {
+    if (checkWebPSupport() && (src.endsWith('.jpg') || src.endsWith('.png'))) {
       // Try to use WebP version if available
-      const webpSrc = src.replace('.jpg', '.webp');
+      const webpSrc = src.replace(/\.(jpg|png)$/, '.webp');
       const img = new Image();
       img.onload = () => {
         setImageSrc(webpSrc);

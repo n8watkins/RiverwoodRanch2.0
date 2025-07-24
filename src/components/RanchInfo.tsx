@@ -6,6 +6,7 @@ import {
   FileText
 } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import OptimizedImage from "./OptimizedImage";
 
 export default function RanchInfo() {
   const { ref: participationRef, isVisible: participationVisible } = useScrollAnimation();
@@ -25,10 +26,12 @@ export default function RanchInfo() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div className={`scroll-animate scroll-slide-up ${duesVisible ? 'visible' : ''}`}>
               <div className="rounded-xl overflow-hidden shadow-xl h-64 md:h-80 lg:h-96 transform hover:scale-105 transition-transform duration-300">
-                <img 
+                <OptimizedImage
                   src="/images/ranch/gate-photo.png" 
                   alt="Ranch gate entrance" 
                   className="object-cover w-full h-full"
+                  loading="lazy"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                 />
               </div>
             </div>
@@ -255,10 +258,12 @@ export default function RanchInfo() {
             
             <div className={`scroll-animate scroll-slide-up ${historyVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
               <div className="rounded-xl overflow-hidden shadow-lg h-80 md:h-96 lg:h-[500px] transform hover:scale-105 transition-transform duration-300">
-                <img 
+                <OptimizedImage
                   src="/images/ranch/tractor.jpg" 
                   alt="Ranch maintenance tractor" 
                   className="object-cover object-center w-full h-full"
+                  loading="lazy"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                 />
               </div>
             </div>

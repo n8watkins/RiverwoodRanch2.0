@@ -1,5 +1,6 @@
 import { useLocation } from "wouter";
 import { Sun, MapPin } from "lucide-react";
+import OptimizedImage from "./OptimizedImage";
 
 import {
   scrollToElementWithNavbarOffset,
@@ -30,10 +31,12 @@ export default function Footer() {
       {/* Green Hills Section */}
       <section className="relative h-80 md:h-96 lg:h-[28rem] overflow-hidden">
         <div className="absolute inset-0">
-          <img
+          <OptimizedImage
             src="/images/ranch/green-hills.png"
             alt="Green hills surrounding Riverwood Ranch"
             className="w-full h-full object-cover"
+            loading="lazy"
+            sizes="100vw"
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[var(--ranch-green-800)]/30 to-[var(--ranch-green-800)]"></div>
