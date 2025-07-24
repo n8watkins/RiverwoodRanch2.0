@@ -55,7 +55,7 @@ export default function SimpleNavbar() {
                 window.location.href = "/";
               }
             }}
-            className="flex items-center gap-3 text-2xl font-bold text-[var(--ranch-green-700)] hover:text-[var(--ranch-green-600)] transition-colors duration-300 py-3 bg-transparent border-none cursor-pointer"
+            className="flex items-center gap-3 text-2xl font-bold text-[var(--ranch-gold-500)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 py-3 bg-transparent border-none cursor-pointer"
           >
             <img 
               src="/images/ranch/tractor_yellow.png" 
