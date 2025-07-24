@@ -4,13 +4,13 @@ import { scrollToElement } from "@/lib/utils";
 import OptimizedImage from "./OptimizedImage";
 
 const ranchImages = [
-  "/images/ranch/ranch1.jpg",
-  "/images/ranch/ranch2.jpg", 
-  "/images/ranch/ranch3.jpg",
-  "/images/ranch/ranch4.jpg",
-  "/images/ranch/ranch5.jpg",
-  "/images/ranch/ranch6.jpg",
-  "/images/ranch/ranch7.jpg"
+  "/images/ranch/ranch1.webp",
+  "/images/ranch/ranch2.webp", 
+  "/images/ranch/ranch3.webp",
+  "/images/ranch/ranch4.webp",
+  "/images/ranch/ranch5.webp",
+  "/images/ranch/ranch6.webp",
+  "/images/ranch/ranch7.webp"
 ];
 
 export default function SimpleHero() {

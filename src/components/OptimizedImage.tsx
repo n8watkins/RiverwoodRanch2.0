@@ -25,34 +25,18 @@ export default function OptimizedImage({
   const [srcSet, setSrcSet] = useState<string>('');
 
   useEffect(() => {
-    // Check if WebP is supported
-    const checkWebPSupport = () => {
-      const canvas = document.createElement('canvas');
-      canvas.width = 1;
-      canvas.height = 1;
-      return canvas.toDataURL('image/webp').indexOf('image/webp') === 0;
-    };
-
     // Set initial image source
     setImageSrc(src);
     
-    if (checkWebPSupport() && (src.endsWith('.jpg') || src.endsWith('.png'))) {
-      // Try to use WebP version if available
-      const webpSrc = src.replace(/\.(jpg|png)$/, '.webp');
-      
-      // Generate srcset for responsive images
-      if (responsive) {
-        const baseName = webpSrc.replace('.webp', '');
-        const responsiveSrcSet = `
-          ${baseName}-mobile.webp 640w,
-          ${baseName}-tablet.webp 1024w,
-          ${baseName}-desktop.webp 1920w
-        `.trim();
-        setSrcSet(responsiveSrcSet);
-      }
-      
-      // Update to WebP source
-      setImageSrc(webpSrc);
+    // Generate srcset for responsive images if it's a webp file
+    if (responsive && src.endsWith('.webp')) {
+      const baseName = src.replace('.webp', '');
+      const responsiveSrcSet = `
+        ${baseName}-mobile.webp 640w,
+        ${baseName}-tablet.webp 1024w,
+        ${baseName}-desktop.webp 1920w
+      `.trim();
+      setSrcSet(responsiveSrcSet);
     }
   }, [src, responsive]);
 

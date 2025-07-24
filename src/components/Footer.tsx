@@ -32,7 +32,7 @@ export default function Footer() {
       <section className="relative h-80 md:h-96 lg:h-[28rem] overflow-hidden">
         <div className="absolute inset-0">
           <OptimizedImage
-            src="/images/ranch/green-hills.png"
+            src="/images/ranch/green-hills.webp"
             alt="Green hills surrounding Riverwood Ranch"
             className="w-full h-full object-cover"
             loading="lazy"

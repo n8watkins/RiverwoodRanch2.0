@@ -27,7 +27,7 @@ export default function RanchInfo() {
             <div className={`scroll-animate scroll-slide-up ${duesVisible ? 'visible' : ''}`}>
               <div className="rounded-xl overflow-hidden shadow-xl h-64 md:h-80 lg:h-96 transform hover:scale-105 transition-transform duration-300">
                 <OptimizedImage
-                  src="/images/ranch/gate-photo.png" 
+                  src="/images/ranch/gate-photo.webp" 
                   alt="Ranch gate entrance" 
                   className="object-cover w-full h-full"
                   loading="lazy"
@@ -259,7 +259,7 @@ export default function RanchInfo() {
             <div className={`scroll-animate scroll-slide-up ${historyVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
               <div className="rounded-xl overflow-hidden shadow-lg h-80 md:h-96 lg:h-[500px] transform hover:scale-105 transition-transform duration-300">
                 <OptimizedImage
-                  src="/images/ranch/tractor.jpg" 
+                  src="/images/ranch/tractor.webp" 
                   alt="Ranch maintenance tractor" 
                   className="object-cover object-center w-full h-full"
                   loading="lazy"

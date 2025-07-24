@@ -46,7 +46,7 @@ arise.
           <div className={`lg:w-1/2 scroll-animate scroll-slide-up ${sectionVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
             <div className="rounded-xl overflow-hidden shadow-xl h-[32rem] mb-8 transform hover:scale-105 transition-transform duration-300">
               <OptimizedImage
-                src="/images/ranch/aboutRiverwood.jpg" 
+                src="/images/ranch/aboutRiverwood.webp" 
                 alt="About Riverwood Ranch" 
                 className="object-cover w-full h-full"
                 loading="lazy"
