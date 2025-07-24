@@ -15,10 +15,7 @@ export default defineConfig({
       'localhost',
       '127.0.0.1',
       '.lhr.life'
-    ],
-    headers: {
-      'Cache-Control': 'public, max-age=31536000'
-    }
+    ]
   },
   build: {
     // Optimize chunk splitting
