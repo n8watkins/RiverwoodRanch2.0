@@ -151,7 +151,7 @@ export default function RanchInfo() {
                       }}
                       className="btn-outline"
                     >
-                      View Ranch Bylaws
+                      By-Laws
                       <ChevronRight className="ml-2" size={20} />
                     </button>
                     <button 

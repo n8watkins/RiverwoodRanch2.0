@@ -45,8 +45,8 @@ arise.
           <div className={`lg:w-1/2 scroll-animate scroll-slide-up ${sectionVisible ? 'visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
             <div className="rounded-xl overflow-hidden shadow-xl h-[32rem] mb-8 transform hover:scale-105 transition-transform duration-300">
               <img 
-                src="/images/ranch/20250413_112024.jpg" 
-                alt="Ranch private roads and pathways" 
+                src="/images/ranch/aboutRiverwood.jpg" 
+                alt="About Riverwood Ranch" 
                 className="object-cover w-full h-full"
               />
             </div>
@@ -54,12 +54,12 @@ arise.
             <div className="flex flex-col sm:flex-row gap-4 mt-6 justify-center">
               <button 
                 onClick={() => {
-                  window.open("https://drive.google.com/file/d/19O-utM6XXc-BGI39_Az8V1Hyu22_1LcU/view", "_blank");
+                  window.open("https://drive.google.com/file/d/1MWWENXX8BF5r0lkHj7SIrb_22ig0LZ8l/view?usp=sharing", "_blank");
                 }}
                 className="btn-outline"
               >
                 <Map className="mr-2" size={20} />
-                View Road Maps
+                View Street Map
                 <ChevronRight className="ml-2" size={20} />
               </button>
               

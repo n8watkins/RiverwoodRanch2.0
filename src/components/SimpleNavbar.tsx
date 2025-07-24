@@ -44,7 +44,7 @@ export default function SimpleNavbar() {
 
   return (
     <header className="fixed top-0 left-0 w-full bg-[var(--ranch-green-800)] backdrop-blur-sm bg-opacity-95 text-white shadow-lg z-50">
-      <div className="container-ranch px-4 py-2">
+      <div className="container-ranch px-4 py-6">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <button 
@@ -55,8 +55,13 @@ export default function SimpleNavbar() {
                 window.location.href = "/";
               }
             }}
-            className="text-2xl font-bold text-[var(--ranch-gold-500)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 py-3 bg-transparent border-none cursor-pointer"
+            className="flex items-center gap-3 text-2xl font-bold text-[var(--ranch-gold-500)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 py-3 bg-transparent border-none cursor-pointer"
           >
+            <img 
+              src="/images/ranch/tractor_yellow.png" 
+              alt="Riverwood Ranch Logo" 
+              className="w-10 h-10 object-contain"
+            />
             Riverwood Ranch
           </button>
 
