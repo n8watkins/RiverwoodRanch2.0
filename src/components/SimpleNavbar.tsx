@@ -85,6 +85,7 @@ export default function SimpleNavbar() {
           <button
             onClick={toggleMenu}
             className="md:hidden p-3 rounded-lg hover:bg-[var(--ranch-green-600)] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[var(--ranch-gold-400)] focus:ring-offset-2 focus:ring-offset-[var(--ranch-green-500)]"
+            aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
           >
             {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>

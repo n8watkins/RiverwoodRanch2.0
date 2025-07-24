@@ -61,6 +61,8 @@ export default function FAQ() {
                   <button
                     onClick={() => toggleFAQ(index)}
                     className="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-[var(--ranch-cream-100)] transition-colors duration-200"
+                    aria-expanded={openFAQ === index}
+                    aria-label={`${openFAQ === index ? 'Collapse' : 'Expand'} FAQ: ${faq.question}`}
                   >
                     <h3 className="font-semibold text-[var(--ranch-green-700)] pr-4">
                       {faq.question}

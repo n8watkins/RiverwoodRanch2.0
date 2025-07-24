@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { ChevronRight } from "lucide-react";
 import { scrollToElement } from "@/lib/utils";
+import OptimizedImage from "./OptimizedImage";
 
 const ranchImages = [
   "/images/ranch/ranch1.jpg",
@@ -43,10 +44,13 @@ export default function SimpleHero() {
                 index === currentImageIndex ? 'opacity-100' : 'opacity-0'
               }`}
             >
-              <img
+              <OptimizedImage
                 src={image}
                 alt={`Riverwood Ranch view ${index + 1}`}
                 className="w-full h-full object-cover"
+                loading={index === 0 ? "eager" : "lazy"}
+                fetchpriority={index === 0 ? "high" : "auto"}
+                sizes="100vw"
               />
             </div>
           ))}
@@ -56,10 +60,11 @@ export default function SimpleHero() {
         <div className="animate-slide-up flex flex-col sm:flex-row items-center sm:items-center gap-4 sm:gap-0 bg-transparent sm:bg-[var(--ranch-green-800)]/90 p-0 sm:p-4 rounded-lg w-full sm:w-auto justify-center sm:justify-start">
             {/* Tractor Image - Show on mobile, hide on larger screens */}
             <div className="flex-shrink-0 block sm:hidden mb-4">
-              <img 
+              <OptimizedImage
                 src="/images/ranch/tractor_yellow.png" 
                 alt="Yellow tractor" 
                 className="w-48 h-48 object-contain"
+                loading="eager"
               />
             </div>
 
@@ -83,10 +88,11 @@ export default function SimpleHero() {
             
             {/* Tractor Image - Show on larger screens, hide on mobile */}
             <div className="flex-shrink-0 hidden sm:block">
-              <img 
+              <OptimizedImage
                 src="/images/ranch/tractor_yellow.png" 
                 alt="Yellow tractor" 
                 className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 lg:w-48 lg:h-48 xl:w-52 xl:h-52 2xl:w-64 2xl:h-64 object-contain"
+                loading="eager"
               />
             </div>
           </div>
@@ -121,10 +127,13 @@ export default function SimpleHero() {
                 index === currentImageIndex ? 'opacity-100' : 'opacity-0'
               }`}
             >
-              <img
+              <OptimizedImage
                 src={image}
                 alt={`Riverwood Ranch view ${index + 1}`}
                 className="w-full h-full object-cover"
+                loading={index === 0 ? "eager" : "lazy"}
+                fetchpriority={index === 0 ? "high" : "auto"}
+                sizes="100vw"
               />
             </div>
           ))}
