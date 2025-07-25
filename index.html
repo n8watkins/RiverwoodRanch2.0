@@ -2,11 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/images/ranch/tractor_yellow.png" />
-    <link rel="apple-touch-icon" href="/images/ranch/tractor_yellow.png" />
-    <link rel="shortcut icon" type="image/png" href="/images/ranch/tractor_yellow.png" />
+    <link rel="icon" type="image/webp" href="/images/ranch/tractor_yellow.webp" />
+    <link rel="apple-touch-icon" href="/images/ranch/tractor_yellow.webp" />
+    <link rel="shortcut icon" type="image/webp" href="/images/ranch/tractor_yellow.webp" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Riverwood Ranch</title>
+    
     <meta name="description" content="Welcome to Riverwood Ranch - A private community in Southern California. Established in 1947, maintaining 1-1/2 miles of private roads serving 37 properties adjacent to the Angeles National Forest." />
     <meta property="og:title" content="Riverwood Ranch" />
     <meta property="og:description" content="Welcome to Riverwood Ranch - A private community in Southern California. Established in 1947, maintaining 1-1/2 miles of private roads serving 37 properties adjacent to the Angeles National Forest." />
@@ -14,8 +15,9 @@
     <meta property="og:type" content="website" />
     
     <!-- Preload critical resources -->
-    <link rel="preload" href="/images/ranch/ranch1.jpg" as="image" fetchpriority="high">
-    <link rel="preload" href="/images/ranch/tractor_yellow.png" as="image">
+    <link rel="preload" href="/images/ranch/ranch1.webp" as="image" fetchpriority="high">
+    <link rel="preload" href="/images/ranch/tractor_yellow.webp" as="image" fetchpriority="high">
+    <link rel="preload" href="/images/ranch/aboutRiverwood.webp" as="image" fetchpriority="high">
     
     <!-- DNS Prefetch for external resources -->
     <link rel="dns-prefetch" href="https://fonts.googleapis.com">
@@ -23,6 +25,29 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      // Unregister ALL service workers
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function(registrations) {
+          for(let registration of registrations) {
+            registration.unregister().then(function(success) {
+              if (success) {
+                console.log('Service worker unregistered:', registration.scope);
+                // Force reload after unregistering to clear cache
+                if (!sessionStorage.getItem('sw-unregistered')) {
+                  sessionStorage.setItem('sw-unregistered', 'true');
+                  window.location.reload(true);
+                }
+              }
+            });
+          }
+        });
+        // Clear session flag on successful load
+        window.addEventListener('load', function() {
+          sessionStorage.removeItem('sw-unregistered');
+        });
+      }
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
