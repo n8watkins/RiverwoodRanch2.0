@@ -49,7 +49,8 @@ arise.
                 src="/images/ranch/aboutRiverwood.webp" 
                 alt="About Riverwood Ranch" 
                 className="object-cover object-center w-full h-full"
-                loading="lazy"
+                loading="eager"
+                fetchpriority="high"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>

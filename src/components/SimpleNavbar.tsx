@@ -52,9 +52,11 @@ export default function SimpleNavbar() {
             className="flex items-center gap-3 text-2xl font-bold text-[var(--ranch-gold-500)] hover:text-[var(--ranch-gold-400)] transition-colors duration-300 py-3 bg-transparent border-none cursor-pointer"
           >
             <img 
-              src="/images/ranch/tractor_yellow.png" 
+              src="/images/ranch/tractor_yellow.webp" 
               alt="Riverwood Ranch Logo" 
               className="w-10 h-10 object-contain"
+              loading="eager"
+              fetchPriority="high"
             />
             Riverwood Ranch
           </button>
